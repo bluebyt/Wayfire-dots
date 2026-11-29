@@ -1,22 +1,24 @@
 sort=-time
 layer=bottom
-background-color=#2b3339CC
+background-color=#2e3440CC
+text-color=#c0caf5
 width=300
 height=110
 border-size=2
-border-color=#4c566a
-border-radius=17
+border-color=#5e81ac
+border-radius=15
 icons=1
 max-icon-size=64
+max-history=30
 default-timeout=900000
 ignore-timeout=1
-font=JetBrains Mono 12
+font=CaskaydiaCove Nerd Font 12
 
 [urgency=low]
-border-color=#cccccc
+border-color=#5e81ac
 
 [urgency=normal]
-border-color=#d08770
+border-color=#5e81ac
 
 [urgency=high]
 border-color=#bf616a
@@ -25,3 +27,34 @@ default-timeout=0
 [category=mpd]
 default-timeout=20000
 group-by=category
+
+[app-name="Music Player Daemon"]
+# on-button-left=exec hyprctl dispatch workspace 9
+
+# [desktop-entry="mpdris2"]
+# on-button-left=exec sh -c '/home/bluebyt/.config/ipc-scripts/work1.py'
+
+[app-name="Firefox"]
+# on-button-left=invoke-default-action
+
+# [app-name="Zen"]
+# on-button-left=exec /home/bluebyt/.config/ipc-scripts/work2.py
+
+# [desktop-entry="dev.vencord.Vesktop"]
+# on-button-left=
+
+[desktop-entry=vesktop]
+on-button-left=exec /usr/bin/python3 /home/bluebyt/.config/ipc-scripts/vesktop.py "$id"
+
+# [app-name="Web"]
+# on-button-left=
+# on-button-right=invoke-default-action
+
+# [app-name="notify-send"] 
+# on-button-left=exec /home/bluebyt/.bin/date.sh
+
+# makoctl reload // Load last config
+# makoctl restore // Load last notify
+# makoctl list // List notification
+# makoctl history
+
