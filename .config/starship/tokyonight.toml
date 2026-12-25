@@ -1,0 +1,159 @@
+format = """
+[╭─](surface2)\
+$os\
+[ ](bg:frost0 fg:surface2)\
+$username\
+[](bg:frost1 fg:frost0)\
+$directory\
+[](bg:frost2 fg:frost1)\
+$git_branch\
+$git_status\
+$git_commit\
+$rust\
+$python\
+[](fg:frost2)\
+$fill\
+[](fg:aurora0)\
+$status\
+[](fg:snow0 bg:aurora0)\
+$cmd_duration\
+[](bg:snow0 fg:surface2)\
+$time\
+[─╮](fg:surface2)\
+$line_break\
+[╰─](surface2)\
+$character\
+"""
+
+right_format = """
+[─╯](surface2)\
+"""
+palette = 'tokyonight'
+
+[palettes.tokyonight]
+aurora0 = "#f7768e"
+aurora1 = "#ff9e64"
+aurora2 = "#e0af68"
+aurora3 = "#9ece6a"
+aurora4 = "#bb9af7"
+frost0 = "#7dcfff"
+frost1 = "#7aa2f7"
+frost2 = "#3d59a1"
+snow0 = "#c0caf5"
+snow1 = "#a9b1d6"
+snow2 = "#9aa5ce"
+surface2 = "#565f89"
+surface1 = "#414868"
+surface0 = "#292e42"
+base = "#1a1b26"
+crust = "#16161e"
+
+
+[os]
+format = "[ $symbol]($style)()"
+style = "bg:surface2 fg:snow0"
+disabled = false
+
+[os.symbols]
+Arch = " "
+
+[username]
+show_always = true
+style_user = "bg:frost0 fg:crust"
+style_root = "bg:frost0 fg:crust bold"
+format = '[$user ]($style)'
+
+[hostname]
+format = '[@$hostname ](bg:snow0 fg:surface2)'
+ssh_only = false
+disabled = false
+
+[fill]
+symbol = ' '
+style = 'bold snow0'
+
+[directory]
+style = "bg:frost1 fg:crust"
+format = '[ $path ]($style)[$read_only]($read_only_style)'
+truncation_length = 3
+truncation_symbol = "…/"
+read_only = ' '
+read_only_style = 'bg:frost1 fg:crust'
+
+[directory.substitutions]
+"Documents" = "󰈙 "
+"Downloads" = " "
+"Music" = "󰝚 "
+"Pictures" = " "
+"Developer" = "󰲋 "
+
+[git_branch]
+symbol = ""
+style = "bg:frost2"
+format = '[[ $symbol $branch ](fg:crust bg:frost2)]($style)'
+
+[git_commit]
+format = '[\($hash$tag\)]($style)[ ]()'
+style = 'bg:frost2'
+commit_hash_length = 8
+tag_symbol = " \uf412 "
+tag_disabled = false
+disabled = false
+
+[git_status]
+style = "bg:frost2"
+format = '[[($all_status$ahead_behind )](fg:crust bg:frost2)]($style)'
+
+[c]
+symbol = " "
+style = "bg:aurora0"
+format = '[[ $symbol( $version) ](fg:crust bg:aurora0)]($style)'
+
+[rust]
+symbol = ""
+style = "bg:aurora0"
+format = '[[ $symbol( $version) ](fg:crust bg:aurora0)]($style)'
+
+[python]
+symbol = ""
+style = "bg:aurora0"
+format = '[[ $symbol( $version)(\(#$virtualenv\)) ](fg:crust bg:aurora0)]($style)'
+
+[docker_context]
+symbol = ""
+style = "bg:frost0"
+detect_files = ['docker-compose.yml', 'docker-compose.yaml', 'Dockerfile']
+only_with_files = true
+format = '[[ $symbol( $context) ](fg:crust bg:frost0)]($style)'
+disabled = false
+
+[conda]
+symbol = "  "
+style = "fg:crust bg:frost0"
+format = '[$symbol$environment ]($style)'
+ignore_base = false
+
+[status]
+format = "[$symbol $status ( \uf0a2)]($style)"
+style = 'bg:aurora0 fg:surface2'
+success_symbol = ''
+symbol = " \u2717"
+disabled = false
+map_symbol = false
+
+[time]
+format = "[ $time  ]($style)"
+style = 'bg:surface2 fg:snow0'
+disabled = false
+
+[cmd_duration]
+show_milliseconds = false
+format = "[ took [$duration ](bold fg:surface0 bg:snow0)](fg:surface0 bg:snow0)"
+disabled = false
+show_notifications = true
+min_time_to_notify = 45000
+
+[character]
+disabled = false
+success_symbol = '[❯](bold fg:frost2)'
+error_symbol = '[❯](bold fg:aurora0)'
