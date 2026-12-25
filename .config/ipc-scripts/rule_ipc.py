@@ -9,14 +9,14 @@ RULES = [
     {"title": "Properties", "geometry": (378, 91, 572, 541)},
     {"app_id": "Alacritty", "geometry": (797, 277, 933, 636), "alpha": 0.8},
     {"title": "kittyfirst", "geometry": (259, 662, 786, 480), "alpha": 0.8, "workspace": (0, 0)},
-    {"title": "kittymain", "geometry": (248, 648, 788, 566), "alpha": 0.8, "workspace": (2, 0)},
+    {"title": "kittymain", "geometry": (264, 656, 776, 542), "alpha": 0.8, "workspace": (2, 0)},
     {"title": "kittylayout", "geometry": (247, 51, 1920, 1203), "alpha": 0.8, "workspace": (0, 2)},
     {"app_id": "brave-browser", "geometry": (236, 51, 1990, 1232), "alpha": 1.0, "workspace": (1, 0)},
     {"app_id": "org.wezfurlong.wezterm", "geometry": (253, 667, 969, 627), "alpha": 0.8, "workspace": (2, 2)},
     {"app_id": "com.lite_xl.LiteXL", "geometry": (1027, 43, 1213, 1223), "alpha": 0.8, "workspace": (2, 0)},
     {"app_id": "org.gnome.TextEditor", "geometry": (1057, 55, 1164, 1201), "alpha": 0.8, "workspace": (2, 0)},
-    {"app_id": "com.lite_xl.LiteXL", "geometry": (1027, 43, 1213, 1223), "alpha": 0.8, "workspace": (2, 0)},
     {"app_id": "nwg-look", "geometry": (261, 95, 965, 519), "alpha": 0.8, "workspace": (0, 1)},
+    {"app_id": "swayimg", "geometry": (1330, 650, 818, 506), "workspace": (0, 0)},
     {"app_id": "blueman-manager", "geometry": (363, 796, 640, 500), "alpha": 0.7, "workspace": (0, 1)},
     {"app_id": "org.pulseaudio.pavucontrol", "geometry": (282, 86, 800, 500), "alpha": 0.9, "workspace": (0, 1)},
     {"app_id": "firefox", "geometry": (273, 70, 1900, 1174), "alpha": 1.0, "workspace": (1, 1)},
@@ -34,7 +34,7 @@ RULES = [
     {"app_id": "org.gnome.Ptyxis", "geometry": (251, 663, 726, 492), "alpha": 0.8, "workspace": (2, 0)},
     {"app_id": "com.raggesilver.BlackBox", "geometry": (298, 674, 1008, 624), "alpha": 0.8, "workspace": (2, 2)},
     {"app_id": "io.github.celluloid_player.Celluloid", "geometry": (1489, 356, 726, 510)},
-    {"app_id": "org.kde.kdenlive", "alpha": 0.9, "workspace": (2, 2)},
+    {"app_id": "org.kde.kdenlive", "alpha": 0.8, "workspace": (2, 2)},
     {"app_id": "panel", "alpha": 0.6},
     {"title": "Rendering — Kdenlive", "geometry": (865, 398, 960, 800)},
     {"title": "Picture-in-Picture", "always_on_top": True},
@@ -47,7 +47,7 @@ RULES = [
     {"app_id_contains": "xfce4-taskmanager", "alpha": 0.8},
     {"app_id_contains": "rofi", "alpha": 0.9},
     {"app_id_contains": "ironbar", "alpha": 0.9},
-    {"app_id": "org.gnome.World.Secrets", "geometry": (269, 652, 851, 531), "alpha": 0.7, "workspace": (0, 1)},
+    {"app_id": "org.gnome.World.Secrets", "geometry": (269, 729, 851,531 ), "alpha": 0.7, "workspace": (0, 1)},
     {"app_id": "org.gnome.Epiphany", "geometry": (389, 66, 1811, 1188), "alpha": 1.0, "workspace": (1, 2)},
     {"app_id": "so.libdb.dissent", "geometry": (317, 73, 1650, 1144), "alpha": 0.9, "workspace": (1, 2)},
     {"title": "Resources", "geometry": (1190, 81, 928, 1028), "alpha": 0.8, "workspace": (0, 1)},
@@ -70,7 +70,7 @@ RULES = [
     {"app_id": "org.gnome.Totem", "geometry": (1363, 658, 763, 492), "alpha": 1.0, "workspace": (0, 0)},
     {"app_id": "org.nickvision.tubeconverter", "geometry": (1423, 98, 692, 621), "alpha": 0.8, "workspace": (2, 2)},
     {"app_id": "com.mitchellh.ghostty", "geometry": (298, 695, 705, 508), "alpha": 0.8, "workspace": (2, 0)},
-    {"app_id": "waypaper", "geometry": (1273, 686, 843, 636), "alpha": 0.8, "workspace": (0, 1)},
+    {"app_id": "waypaper", "geometry": (273, 97, 858, 602), "alpha": 0.8, "workspace": (0, 1)},
     {"app_id": "clipse", "alpha": 0.8},
     {"app_id": "org.gnome.Terminal", "geometry": (289, 82, 1861, 1188), "alpha": 0.8, "workspace": (0, 2)},
     {"app_id": "com.toolstack.Folio", "alpha": 0.8},
@@ -93,17 +93,20 @@ RULES = [
     {"app_id": "gimp", "move": (245, 61), "alpha": 1.0, "workspace": (2, 2)},
     {"app_id": "com.example.Nordic", "alpha": 0.8},
     {"app_id": "helium", "geometry": (250, 51, 1946, 1252), "alpha": 1.0, "workspace": (1, 0)},
-    {"app_id": "mpv", "geometry": (1329, 671, 818, 482), "workspace": (0, 0)},
+  # {"app_id": "mpv", "geometry": (1329, 671, 818, 482), "workspace": (0, 0)},
     {"app_id": "org.inkscape.Inkscape", "geometry": (291, 84, 1784, 1058), "workspace": (0, 2)},
     {"app_id": "vivaldi-stable", "geometry": (250, 51, 1946, 1252), "alpha": 1.0, "workspace": (1, 0)},
     {"title": "Save", "geometry": (781, 249, 770, 462)},
     {"title": "Save As", "geometry": (781, 249, 770, 462)},
     {"title": "file to save", "geometry": (722, 288, 934, 567)},
+ #  {"title": "bluebyt - Luciole", "geometry": (263, 67, 790, 591), "alpha": 0.8, "workspace": (0, 0)},
+ #  {"title": "Downloads - Luciole", "geometry": (244, 74, 812, 612), "alpha": 0.8, "workspace": (0, 2)},
+ #  {"title": "media - Luciole", "geometry": (268, 60, 967, 609), "alpha": 0.8, "workspace": (2, 2)},
 ]
 
 def matches_rule(view, rule):
-    app_id = view.get("app-id", "")
-    title = view.get("title", "")
+    app_id = view.get("app-id") or ""
+    title = view.get("title") or ""
 
     if "app_id" in rule and rule["app_id"] == app_id:
         return True
@@ -113,31 +116,35 @@ def matches_rule(view, rule):
         return True
     return False
 
-def apply_rule(sock, view_id, rule):
-    if "geometry" in rule:
-        x, y, w, h = rule["geometry"]
-        sock.configure_view(view_id, x, y, w, h)
-    elif "move" in rule:
-        x, y = rule["move"]
-        # Retain width/height while moving x, y
-        view_info = sock.get_view(view_id)
-        if view_info and "geometry" in view_info:
-            w = view_info["geometry"]["width"]
-            h = view_info["geometry"]["height"]
+
+APPLIED_VIEWS = set()
+
+
+def apply_rule(sock, view_id, rule, is_initial_map=True):
+    if is_initial_map:
+        if rule.get("sticky"):
+            sock.set_view_sticky(view_id, True)
+
+        if "geometry" in rule:
+            x, y, w, h = rule["geometry"]
             sock.configure_view(view_id, x, y, w, h)
+        elif "move" in rule:
+            x, y = rule["move"]
+            view_info = sock.get_view(view_id)
+            if view_info and "geometry" in view_info:
+                w = view_info["geometry"]["width"]
+                h = view_info["geometry"]["height"]
+                sock.configure_view(view_id, x, y, w, h)
+
+        if "workspace" in rule:
+            ws_x, ws_y = rule["workspace"]
+            sock.send_view_to_workspace(view_id, ws_x, ws_y)
+
+        if rule.get("always_on_top"):
+            sock.set_view_always_on_top(view_id, True)
 
     if "alpha" in rule:
         sock.set_view_alpha(view_id, rule["alpha"])
-        
-    if "workspace" in rule:
-        ws_x, ws_y = rule["workspace"]
-        sock.send_view_to_workspace(view_id, ws_x, ws_y)
-
-    if rule.get("sticky"):
-        sock.set_view_sticky(view_id, True)
-
-    if rule.get("always_on_top"):
-        sock.set_view_always_on_top(view_id, True)
 
 def main():
     sock = WayfireSocket()
@@ -146,23 +153,36 @@ def main():
     while True:
         try:
             msg = sock.read_next_event()
-            if not msg:
+            if not isinstance(msg, dict):
                 continue
 
-            # Process view lifecycle events
-            if msg.get("event") in ["view-mapped", "view-created", "view-title-changed"]:
-                view = msg.get("view", {})
-                view_id = view.get("id")
+            event = msg.get("event")
+            view = msg.get("view")
+            if not isinstance(view, dict):
+                continue
 
-                if not view_id:
-                    continue
+            view_id = view.get("id")
+            if not view_id:
+                continue
 
+            if event == "view-mapped":
+                APPLIED_VIEWS.add(view_id)
                 for rule in RULES:
                     if matches_rule(view, rule):
-                        apply_rule(sock, view_id, rule)
+                        apply_rule(sock, view_id, rule, is_initial_map=True)
+
+            elif event == "view-title-changed" and view_id in APPLIED_VIEWS:
+                for rule in RULES:
+                    if matches_rule(view, rule):
+                        apply_rule(sock, view_id, rule, is_initial_map=False)
+
+            elif event == "view-unmapped":
+                APPLIED_VIEWS.discard(view_id)
 
         except Exception as e:
+            print(f"IPC error: {e}", flush=True)
             time.sleep(0.1)
+
 
 if __name__ == "__main__":
     main()
