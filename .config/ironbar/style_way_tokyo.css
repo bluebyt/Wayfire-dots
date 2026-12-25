@@ -1,0 +1,396 @@
+.container {
+    font-family: MesloLGSDZ Nerd Font;
+    font-weight: bold;
+    font-size: 19px;
+}
+
+.background {
+    background-color: transparent;
+}
+
+
+
+/* Shared pill/card modules */
+.cava,
+.pacman,
+.sys-disk,
+.sys-cpu,
+.sys-temp,
+.sys-mem,
+.zellij,
+.weather,
+.focused,
+.title,
+.clipboard,
+.script,
+.airpod,
+.zscroll,
+.music,
+.cpu,
+.ram,
+.wayfirekeyboard,
+.clock-container,
+.workspace-container,
+.wlogout,
+.volume,
+.clock {
+    margin: 5px 7px 15px 0;
+    padding: 0 10px;
+    border-radius: 10px;
+    font-weight: bold;
+    background: #1a1b26;
+    opacity: 0.8;
+    box-shadow: rgba(0, 0, 0, 0.45) 1px 1px 3px 0px;
+}
+
+/* Per-module spacing & accent overrides */
+.cava,
+.weather,
+.clipboard,
+.script,
+.airpod,
+.keyboard,
+.wayfirekeyboard {
+    margin-right: 8px;
+}
+
+.script,
+.airpod {
+    margin-left: 8px;
+}
+
+.airpod {
+    padding: 0 10px 0 7px;
+}
+
+.zellij {
+    padding: 0 7px 0 9px;
+}
+
+.zscroll {
+    margin: 5px 5px 15px 7px;
+}
+
+.music {
+    margin: 5px 7px 15px 10px;
+}
+
+.focused,
+.title,
+.clock {
+    margin-left: 5px;
+}
+
+.workspace-container {
+    margin-right: 2px;
+    transition: none;
+}
+
+.clock-container {
+    transition: none;
+}
+
+.clock {
+    font-family: CaskaydiaCove Nerd Font;
+    padding: 0 10px 3px 10px;
+}
+
+.wlogout,
+.volume {
+    padding: 5px 10px;
+    font-weight: bold;
+}
+
+.volume {
+    font-size: 19px;
+}
+
+/* Accents */
+.cava,
+.sys-mem,
+.ram,
+.clock {
+    color: #7dcfff;
+}
+
+.pacman,
+.zellij,
+.airpod,
+.zscroll,
+.clock-date,
+.workspace-number {
+    color: #c3e88d;
+}
+
+.sys-disk {
+    color: #2ac3de;
+}
+
+.sys-cpu,
+.focused,
+.title,
+.music,
+.cpu,
+.wayfirekeyboard {
+    color: #bb9af7;
+}
+
+.keyboard .layout {
+    background-color: #1a1b26;
+    color: #bb9af7;
+    border-radius: 10px;
+}
+
+.keyboard {
+    margin: 5px 7px 15px 0;
+    padding: 0;
+    font-weight: bold;
+    border-radius: 10px;
+/*    overflow: hidden; */
+    opacity: 0.8;
+    box-shadow: rgba(0, 0, 0, 0.45) 1px 1px 3px 0px;
+}
+
+.sys-temp,
+.weather,
+.clock-time,
+.workspace-name {
+    color: #ff9e64;
+}
+
+.clipboard,
+.script,
+.volume {
+    color: #9abdf5;
+}
+
+.wlogout {
+    color: #ff757f;
+}
+
+/* Hover states */
+.wlogout:hover,
+.zellij:hover,
+.script:hover,
+.airpod:hover {
+    color: #7dcfff;
+    background: #1a1b26;
+    border-radius: 10px;
+    min-width: 30px;
+    transition: all 0.3s ease-in-out;
+    opacity: 0.8;
+}
+
+/* Workspaces (.work1-.work9) */
+.workspaces {
+    background: #1a1b26;
+    padding: 5px;
+    margin: 5px 10px 15px 10px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-style: normal;
+    font-size: 16px;
+    color: #ffffff;
+    opacity: 0.8;
+    box-shadow: rgba(0, 0, 0, 0.45) 1px 1px 3px 0px;
+}
+
+.workspaces button {
+    padding: 1px;
+    margin: 0 1px;
+    border-radius: 19px;
+    border: 0;
+    font-weight: bold;
+    color: #7aa2f7;
+    background-color: #3b4261;
+    transition: all 0.3s ease-in-out;
+    opacity: 0.7;
+}
+
+.workspaces .item.focused {
+    color: #ffffff;
+    background: #545c7e;
+    border-radius: 19px;
+    min-width: 50px;
+    transition: all 0.3s ease-in-out;
+    opacity: 1;
+}
+
+.workspaces button:hover {
+    color: #ffffff;
+    background: #545c7e;
+    border-radius: 15px;
+    min-width: 50px;
+    opacity: 0.7;
+}
+
+.work1, .work2, .work3, .work4, .work5, .work6, .work7, .work8, .work9 {
+    padding: 0 5px;
+    margin: 5px 6px 15px 0;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    color: #7dcfff;
+    background: #1a1b26;
+    font-weight: bold;
+    opacity: 0.8;
+    box-shadow: rgba(0, 0, 0, 0.45) 1px 1px 3px 0px;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.work1:hover, .work2:hover, .work3:hover, .work4:hover, .work5:hover,
+.work6:hover, .work7:hover, .work8:hover, .work9:hover {
+    padding: 0 15px;
+    color: #1a1b26;
+    background: #7dcfff;
+}
+
+.work1:active, .work2:active, .work3:active, .work4:active, .work5:active,
+.work6:active, .work7:active, .work8:active, .work9:active,
+.work1:focus, .work2:focus, .work3:focus, .work4:focus, .work5:focus,
+.work6:focus, .work7:focus, .work8:focus, .work9:focus {
+    outline: none;
+    outline-color: transparent;
+    border: none;
+}
+
+.active {
+    background: transparent;
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+
+.active button {
+    padding: 0 10px;
+    margin: 5px 6px 15px 0;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    color: #1a1b26;
+    background: #7dcfff;
+    opacity: 0.8;
+    box-shadow: rgba(0, 0, 0, 0.45) 1px 1px 3px 0px;
+}
+
+/* Labels & popups */
+.clock-time,
+.workspace-name {
+    padding: 0;
+    font-weight: bold;
+}
+
+.clock-time {
+    font-size: 19px;
+}
+
+.clock-date,
+.workspace-number {
+    padding: 0;
+    font-size: 0.55em;
+    font-weight: bold;
+}
+
+.popup-volume,
+.popup-clock,
+.popup-clipboard {
+    border-radius: 10px;
+    color: #c0caf5;
+    background-color: rgba(26, 27, 38, 0.8);
+    box-shadow: rgba(0, 0, 0, 0.45) 1px 1px 3px 0px;
+}
+
+.popup-volume {
+    padding: 0;
+}
+
+.popup-volume .apps-box .app-box .title {
+    color: #c0caf5;
+}
+
+.popup-clock {
+    font-weight: bolder;
+    border: 2px solid #bb9af7;
+}
+
+.popup-clock .calendar-clock {
+    color: #c0caf5;
+    padding-bottom: 0.1em;
+}
+
+.popup-clock .calendar {
+    background-color: rgba(26, 27, 38, 0.8);
+    color: #c0caf5;
+    border-radius: 10px;
+}
+
+.popup-clock .calendar .header {
+    padding-top: 1em;
+    border-top: 1px solid #424242;
+    font-size: 1.5em;
+}
+
+.popup-clock .calendar:selected {
+    background-color: #3d59a1;
+}
+
+.popup-clipboard {
+    margin-left: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid #bb9af7;
+}
+
+.popup-music {
+    margin-left: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    color: #c0caf5;
+    background-color: rgba(26, 27, 38, 0.8);
+    border: 2px solid #bb9af7;
+    box-shadow: rgba(0, 0, 0, 0.45) 1px 1px 3px 0px;
+}
+
+.popup-music .volume .slider {
+    padding: 2px;
+    margin: 5px;
+}
+
+tooltip.background {
+    background-color: rgba(0, 0, 0, 0.5);
+    font-size: 18px;
+    border-radius: 10px;
+    color: #fdfdfd;
+}
+
+tooltip * {
+    padding: 4px;
+    background-color: transparent;
+    color: white;
+}
+
+.host tooltip {
+    background-color: rgba(255, 0, 0, 0.5);
+}
+
+/* Remove GTK focus outlines on clickable Ironbar widgets */
+.container button,
+.container button:focus,
+.container button:focus-visible,
+.keyboard:focus,
+.keyboard:focus-visible,
+.keyboard *:focus,
+.keyboard *:focus-visible,
+.airpod:focus,
+.airpod:focus-visible,
+.wlogout:focus,
+.wlogout:focus-visible,
+.zellij:focus,
+.zellij:focus-visible,
+.script:focus,
+.script:focus-visible {
+    outline: none;
+    outline-color: transparent;
+    outline-offset: 0;
+}
+

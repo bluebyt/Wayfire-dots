@@ -14,6 +14,12 @@ let {
         ]
     }
 
+
+    $workspace = {
+        type = "workspaces"
+        sort = "index"
+    }
+
    $clock = {
        type = "custom"
        bar = [
@@ -55,10 +61,13 @@ let {
       type = "volume"
       format = "{icon} {percentage}%"
       max_volume = 100
+      show_sinks = true
+      show_sources = false
+      show_monitors = false
       icons.volume_high = " "
-      icons.volume_medium = ""
-      icons.volume_low = ""
-      icons.muted = "󰝟"
+      icons.volume_medium = " "
+      icons.volume_low = " "
+      icons.muted = "󰝟 "
       truncate.mode = "end"
       truncate.length = 10
       truncate.max_length = 40
@@ -74,7 +83,7 @@ let {
                type = "label"
                name = "pacman"
                class = "pacman"
-               label = "󰮯 {{15000:~/.config/scripts/package-updates.sh}}"
+               label = "󰮯 {{15000:~/.config/scripts/aur.sh}}"
            }
        ]
    }
@@ -120,13 +129,13 @@ let {
        format = [ " {memory_percent}%" ]
        tooltip = "{{~/.config/ironbar/scripts/mem_tooltip.py --tooltip}}"
    }
-    $keyboard = {
+    $wayfirekeyboard = {
        type = "custom"
        bar = [
            {
                type = "button"
-               name = "keyboard"
-               class = "keyboard"
+               name = "wayfirekeyboard"
+               class = "wayfirekeyboard"
                mode = "watch"
                label = " {{100:~/.config/ipc-scripts/keyboard_layout.py}}"
                on_click = "!~/.config/ipc-scripts/keyboard_layout_toggle.py"
@@ -288,7 +297,7 @@ let {
                type = "label"
                name = "title"
                class = "title"
-               label = " {{watch:2000:~/.config/ipc-scripts/title_test.py}}"
+               label = " {{watch:2000:~/.config/ipc-scripts/title.py}}"
            }
        ]
    }
@@ -393,7 +402,7 @@ $workspacename = {
 
     $start = [ $zscroll $workspacename $title ]
     $center = [ $work1 $work2 $work3 $work4 $work5 $work6 $work7 $work8 $work9 ]
-    $end = [ $airpod $keyboard $SysMem $SysTemp $cpu $SysDisk $pacman $volume $clock2 $wlogout ]
+    $end = [ $airpod $wayfirekeyboard $SysMem $SysTemp $cpu $SysDisk $pacman $volume $clock2 $wlogout ]
 }
 
 in {
