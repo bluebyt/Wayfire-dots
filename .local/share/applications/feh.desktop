@@ -1,1 +1,13 @@
 
+[Desktop Entry]
+Name=feh
+GenericName=feh
+Comment=feh image viewer
+Exec=feh --scale-down -B '#1a1b26' -g 1024x768 --start-at %f
+Icon=org.gnome.Loupe
+Terminal=false
+Type=Application
+Categories=Viewer;
+StartupNotify=false
+Keywords=feh;Image;Picture
+MimeType=image/jpeg;image/png;image/webp
