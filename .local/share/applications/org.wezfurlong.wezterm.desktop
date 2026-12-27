@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=WezTerm
+Comment=Wez's Terminal Emulator
+Keywords=shell;prompt;command;commandline;cmd;terminal
+Icon=org.wezfurlong.wezterm
+StartupWMClass=org.wezfurlong.wezterm
+TryExec=wezterm
+Exec=wezterm start --cwd .
+Type=Application
+Categories=TerminalEmulator;
+Terminal=false
+NoDisplay=false

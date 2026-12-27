@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Kdenlive
+GenericName=Video Editor
+Comment=Nonlinear video editor by KDE
+Exec=env QT_SCALE_FACTOR=1.25 kdenlive %F
+Icon=org.kde.kdenlive
+Terminal=false
+Categories=AudioVideo;AudioVideoEditing;Qt;KDE;
+MimeType=application/x-kdenlive;video/mp4;video/x-matroska;video/webm;video/quicktime;
+StartupWMClass=kdenlive
+
+

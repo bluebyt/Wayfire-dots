@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Lite XL
+Comment=A lightweight text editor written in Lua
+Exec=lite-xl %F
+Icon=/home/bluebyt/.local/share/icons/Tela-circle-nord/scalable/apps/text-editor.svg
+Terminal=false
+StartupWMClass=lite-xl
+Categories=Development;IDE;TextEditor;
+MimeType=text/plain;text/markdown;text/css;text/html;text/javascript;application/javascript;text/xml;application/xml;text/x-python;text/x-lua;application/x-lua;text/x-shellscript;text/x-fish;text/x-csrc;text/x-chdr;text/x-c++src;text/x-c++hdr;text/rust;text/x-ini;application/x-desktop;text/x-log;application/json;application/toml;application/x-yaml;inode/directory;
+

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Exec=/opt/wayfire/bin/wcm
+Icon=org.gnome.SystemMonitor
+Terminal=false
+Categories=System;
+Name=Wayfire Config Manager
+Comment=Gtk3 application to configure wayfire
+StartupNotify=true
+Keywords=wcm;system;wayfire;
+
+

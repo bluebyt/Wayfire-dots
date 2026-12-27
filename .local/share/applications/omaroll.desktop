@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Omaroll
+Comment=Image Viewer
+Exec=env QT_SCALE_FACTOR=1.25 omaroll %F
+Icon=image-x-generic
+Terminal=false
+Categories=Graphics;Viewer;
+MimeType=image/jpeg;image/png;image/gif;image/webp;image/bmp;image/tiff;image/svg+xml;image/avif;image/heif;
+StartupWMClass=omaroll
