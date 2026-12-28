@@ -1,0 +1,99 @@
+[general]
+live_config_reload = true
+import = [
+"~/.config/alacritty/themes/themes/tokyo-night.toml"
+]
+
+[colors]
+draw_bold_text_with_bright_colors = true
+
+[colors.cursor]
+cursor = "#9ABDF5"
+text = "#a9b1d6"
+
+[cursor.style]
+shape = "Underline"
+blinking = "Off"
+
+[font]
+size = 14
+
+[font.bold]
+family = "MesloLGSDZ Nerd Font"
+style = "Bold"
+
+[font.bold_italic]
+family = "MesloLGSDZ Nerd Font"
+style = "Bold Italic"
+
+[font.italic]
+family = "MesloLGSDZ Nerd Font"
+style = "Italic"
+
+[font.normal]
+family = "MesloLGSDZ Nerd Font"
+style = "Regular"
+
+[font.offset]
+x = 0
+y = 0
+
+[font.glyph_offset]
+x = 0
+y = 0
+
+[[keyboard.bindings]]
+action = "Copy"
+key = "C"
+mods = "Control|Shift"
+
+[[keyboard.bindings]]
+action = "Paste"
+key = "V"
+mods = "Control"
+
+[[keyboard.bindings]]
+action = "SearchForward"
+key = "F"
+mode = "~Search"
+mods = "Control|Shift"
+
+[[keyboard.bindings]]
+action = "SearchBackward"
+key = "B"
+mode = "~Search"
+mods = "Control|Shift"
+
+[mouse]
+hide_when_typing = true
+
+[scrolling]
+history = 10000
+multiplier = 10
+
+[selection]
+save_to_clipboard = false
+semantic_escape_chars = ",│`|:\"' ()[]{}<>"
+
+[window]
+#decorations = "none"
+#dynamic_title = true
+#opacity = 1.0
+
+[window.dimensions]
+columns = 80
+lines = 24
+
+[window.padding]
+x = 0
+y = 0
+
+[[keyboard.bindings]]
+key = "C"
+mods = "Control"
+action = "Copy"
+
+[[keyboard.bindings]]
+key = "V"
+mods = "Control"
+action = "Paste"
