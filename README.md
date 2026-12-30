@@ -11,15 +11,13 @@ Wayfire is a 3D Wayland compositor
 <img width="3000" height="1688" alt="test3" src="https://github.com/user-attachments/assets/bb053751-d525-4b5d-b9af-9d1be6c9affd" />
 
 
-
-[Install Wayfire on Youtubes](https://youtu.be/abtU54uMXH0)
-
 ## Details
 - [Wayfire](https://github.com/WayfireWM/wayfire) is a 3D wayland compositor
 - [Pixdecor](https://github.com/soreau/pixdecor) Decorator plugin for wayfire, pixdecor features antialiased rounded corners with shadows and optional animated effects.
 - [Ironbar](https://github.com/JakeStanger/ironbar) Highly customizable Wayland bar for Sway and Wlroots based compositors.
 - [eww](https://github.com/elkowar/eww) Widget on the left
 - [Mako](https://github.com/emersion/mako) notification
+- [Luciole](https://github.com/noctalia-dev/luciole) A native Wayland file manager built to stay smooth
 - [Tokyonight-Dark](https://github.com/Fausto-Korpsvart/Tokyo-Night-GTK-Theme) command: ./install.sh -d ~/.local/share/themes -c dark -l --tweaks black
 - [Tela-circle-icon-theme](https://github.com/vinceliuice/Tela-circle-icon-theme#tela-circle-icon-theme) or [Aretha-Dark-Icons](https://www.gnome-look.org/p/2180417) 
 - [Fish shell](https://github.com/fish-shell/fish-shell) Command line shell
