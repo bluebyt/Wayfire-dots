@@ -22,8 +22,9 @@ Wayfire is a 3D Wayland compositor
 - [Tela-circle-icon-theme](https://github.com/vinceliuice/Tela-circle-icon-theme#tela-circle-icon-theme) or [Aretha-Dark-Icons](https://www.gnome-look.org/p/2180417) 
 - [Fish shell](https://github.com/fish-shell/fish-shell) Command line shell
 - [Startship prompt](https://starship.rs/) Customizable prompt
+- [fastfetch](https://github.com/fastfetch-cli/fastfetch). Terminal fetching system information
 - [Catnap](https://github.com/iinsertNameHere/catnip) A minimalistic and fast system fetch
-- [SwayOSD](https://github.com/ErikReider/SwayOSD) A OSD window for common actions like volume and capslock.
+- [SwayOSD](https://github.com/ErikReider/SwayOSD) A OSD window for common actions like volume and capslock
 - [Lite XL](https://lite-xl.com/) A lightweight, simple, fast, feature-filled, and extremely extensible text editor
 - [Ulauncher](https://ulauncher.io/) Application launcher for Linux
 - [Grimshot-pv](https://github.com/ferdiebergado/grimshot-pv) Script with added screenshot preview on the notification
