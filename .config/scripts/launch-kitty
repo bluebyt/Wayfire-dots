@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+case "$1" in
+  first)
+    exec kitty --title kittyfirst -o initial_window_width=750 -o initial_window_height=528
+    ;;
+  main)
+    exec kitty --title kittymain -o initial_window_width=750 -o initial_window_height=528
+    ;;
+  layout)
+    exec kitty --title kittylayout -o initial_window_width=1920 -o initial_window_height=1203 --session ~/.config/kitty/kitty_layout.conf
+    ;;
+  *)
+    echo "Usage: $0 {first|main|layout}" >&2
+    exit 1
+    ;;
+esac
+
