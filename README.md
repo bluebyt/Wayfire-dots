@@ -4,12 +4,12 @@ Wayfire is a 3D Wayland compositor
 - This guide is for Archlinux and it doesn't provide any installer. Some steps might not be completed.
 
 - For more information, please refer to the Wayfire wiki [Wayfire wiki](https://github.com/WayfireWM/wayfire/wiki)
+
+## Screenshot Tokyonight theme
+<img width="2900" height="1631" alt="screenshot_wayfire_tokyonight_31_dec_2026" src="https://github.com/user-attachments/assets/0b8a3ec0-5c5b-4002-a6b1-09126c3e60ec" />
+
 ## Screenshot with Pixdecor
 ![screenshot_wayfire_2_dec_2024ver2](https://github.com/user-attachments/assets/6ce465da-e8a9-45d5-a87c-8932cd7ae366)
-
-## Screenshot with a mix of GTK4 apps and Pixdecor 
-<img width="3000" height="1688" alt="test3" src="https://github.com/user-attachments/assets/bb053751-d525-4b5d-b9af-9d1be6c9affd" />
-
 
 ## Details
 - [Wayfire](https://github.com/WayfireWM/wayfire) is a 3D wayland compositor
